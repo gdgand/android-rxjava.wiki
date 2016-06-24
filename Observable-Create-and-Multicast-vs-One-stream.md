@@ -1,4 +1,4 @@
-Observable Create
+[Observable Create](http://www.slideshare.net/moltak/rx-creating-operators-observeon-subscribeon-63398314)
 
 [Multicast vs One-Stream](https://docs.google.com/presentation/d/1XOSnOWiKMO5qnCJ6lyMKNpsquMNYcRZTE1peY7k3EVA/edit?usp=sharing)
 
