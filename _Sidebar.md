@@ -12,4 +12,6 @@
 
 [6. 2016.07.06 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/RxJava-Tip)
 
-[7. 2016.07.13 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/RxJava-in-Action)
+[7. 2016.07.20 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/RxJava-in-Action)
+
+[8. 2016.08.03 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/Reactive-Android)
