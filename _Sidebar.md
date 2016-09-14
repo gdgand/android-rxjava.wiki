@@ -9,3 +9,5 @@
 [4. 2016.06.22 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/Observable-Create-and-Multicast-vs-One-stream)
 
 [5. 2016.06.29 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/What-is-Subject)
+
+[6. 2016.07.06 스터디 정리](https://github.com/gdgand/android-rxjava/wiki/RxJava-Tip)
